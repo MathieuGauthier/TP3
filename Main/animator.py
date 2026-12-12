@@ -51,3 +51,4 @@ def generate_animation(duration, step, t_min, t_max, r_min, r_max, scale_min, sc
         cmds.undoInfo(closeChunk=True)
 
 # ------------------------------------------------------------------------------------------------------------------------------
+# correction

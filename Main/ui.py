@@ -118,3 +118,4 @@ class UiAnimator(QWidget):
 
         return group, spins_min, spins_max # Je retourne ensuite le group et les 2 listes.
 # ------------------------------------------------------------------------------------------------------------------------------
+# correction
